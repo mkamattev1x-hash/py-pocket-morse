@@ -1,0 +1,8 @@
+[project]
+name = "py-pocket-morse"
+version = "0.1.0"
+description = "A tiny dependency-free Morse code CLI."
+requires-python = ">=3.9"
+
+[project.scripts]
+pocket-morse = "pocket_morse:main"
